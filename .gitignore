@@ -1,0 +1,23 @@
+# File hasil compile / binary
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# File hasil test dan coverage
+*.test
+*.out
+
+# Go workspace lokal (jaga-jaga kalau nanti pakai banyak module)
+go.work
+go.work.sum
+
+# File rahasia / config lokal (kalau nanti latihan API atau database)
+.env
+
+# Config editor & file sampah OS
+.vscode/
+Thumbs.db
+.DS_Store

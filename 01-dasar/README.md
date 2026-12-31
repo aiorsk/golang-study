@@ -36,7 +36,10 @@ func main() {
 
 **Line 5:** Seperti yang sudah dijelaskan sebelumnya, `fmt.Println()` adalah salah satu fungsi dari `fmt`. Gunanya untuk ngeprint text atau nilai dari variabel apapun di dalam tanda kurung `()`. Di contoh ini, karena di dalam tanda kurung isinya `("Hello World!")`, maka yang text yang keprint nanti adalah `Hello World!` di console.
 
-**Statements**
+---
+
+
+### **Statements**
 
 Simpelnya, `fmt.Println("Hello World!")` adalah statement atau perintah.
 
@@ -63,6 +66,7 @@ Comment adalah kata2 atau kode yang tidak akan dieksekusi. Gunanya cuman sebagai
 
 Comment di go dapat ditulis dengan `//`. Jika commentnya mau banya barisnya, gunakan `/*` pada awalan dan gunakan `*/` pada akhirannya. 
 
+---
 
 
 ## **Variabel**
@@ -107,6 +111,8 @@ func main() {
     c := Hello
 }
 ```
+---
+
 
 ### **Deklarasi Berbarengan**
 
@@ -120,3 +126,27 @@ Kalau tipe data tidak disebutkan, kita mendeklarasikan variabel dengan tipe yang
 var a, b = 6, "Hello"
 c, d := 7, "Samlekom"
 ```
+
+---
+
+
+## **2. Konstanta**
+
+Jika kamu punya variabel yang tidak boleh berubah nilainya, kamu bisa menggunakan keyword `const`. Simpelnya ini membuat sebuah variabel menjadi READ-ONLY dan tidak dapat diubah-ubah, literally arti dari kata konstanta. 
+
+Konstanta dapat ditulis seperti ini :
+
+`const CONSTNAME type = value`
+
+`CONSTNAME` itu namanya, `type` itu tipe variabelnya, `value` ya nilainya.
+
+`const` dapat di deklarasi di dalam, dan di luar fungsi. Kau juga bisa saja tidak menuliskan `type` variabelnya, jadi langsung `const CONSTNAME = value`. Lalu sama seperti `var`, kamu bisa mendeklarasikan `const` dalam bentuk blok biar cepet dan rapih. Contohnya :
+
+```go
+const (
+    g int = 67
+    h = 3.14
+    i = "Halo"
+)
+```
+

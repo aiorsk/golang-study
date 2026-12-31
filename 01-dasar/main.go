@@ -34,4 +34,8 @@ func main() {
 	fmt.Println(d) // Output: 0 (nilai default untuk tipe int)
 	fmt.Println(e) // Output: 1
 	fmt.Println(f) // Output: Hello
+
+	// Konstanta
+	const g string = "Ini adalah konstanta" // Konstanta tidak dapat diubah nilainya setelah dideklarasikan.
+	fmt.Println(g)                          // Output: Ini adalah konstanta
 }

@@ -1,11 +1,10 @@
-# ***Catatan Go-lang dasar***
----
+# **Catatan Go-lang dasar**
 
-## ***1. Syntax, Comments, Variabel***
+## **1. Syntax, Comments, Variabel**
 
-###   ***Syntax***
+###   **Syntax**
 
-***Syntax Dasar***
+**Syntax Dasar**
 
 Syntax atau sintaks di go itu dasarnya ada 4 :
 
@@ -66,10 +65,9 @@ Comment adalah kata2 atau kode yang tidak akan dieksekusi. Gunanya cuman sebagai
 
 Comment di go dapat ditulis dengan `//`. Jika commentnya mau banya barisnya, gunakan `/*` pada awalan dan gunakan `*/` pada akhirannya. 
 
----
 
 
-## ***Variabel***
+## **Variabel**
 
 Dalam Go, ada banyak jenis variabel yang bisa digunakan. Beberapa contohnya adalah :
 
@@ -81,4 +79,46 @@ Dalam Go, ada banyak jenis variabel yang bisa digunakan. Beberapa contohnya adal
 
 `bool` - menyimpan nilai hanya dalam 2 jenis, true atau false.
 
+### **Deklarasi Variabel**
 
+Dalam Go, deklarasi bisa dilakukan dengan dua cara. Yaitu menggunakan `var` atau menggunakan `:=`
+
+Perbedaan `var` dan `:=`
+
+| Tipe | Perbedaan | Contoh Penggunaan |
+| --- | --- | --- |
+| `var` | `var` harus menulis tipe datanya, tetapi bisa digunakan di luar fungsi  | `var variableName type = value` |
+| `:=` | `:=` tidak harus menulis tipe datanya, tetapi harus digunakan di dalam fungsi | `variableName := value` |
+
+Jika kita menggunakan `var`, kita wajib menulis tipe datanya. Namun `var` dapat kita gunakan di luar fungsi. Bahkan untuk memudahkan, kita dapat membuat deklarasinya menjadi bentuk blok seperti ini :
+
+```go
+var (
+    a int // Akan membuat variabel a bertipe int dan karena tidak dikasih value, maka nilai value nya akan menjadi nilai value default nya int yaitu 0
+    b int = 1 // Akan membuat variabel b bertipe int dengan value 1
+    c string = "Hello" // Akan membuat variabel c bertipe string dengan text "Hello"
+)
+```
+
+Jika kita menggunakan `:=` tanpa tipe datanya, nanti Go sendiri akan menentukan tipe datanya. Contohnya jika anda menulis `a := 1`, maka variabel `a` akan otomatis menjadi tipe data `int`. Namun jika kita menggunakan `:=`, kita wajib menulisnya di dalam sebuah fungsi. Contohnya :
+
+```go
+func main() {
+    a := 0
+    b := 1
+    c := Hello
+}
+```
+
+## **Deklarasi Berbarengan**
+
+Jadi di Go, variabel bisa di deklarasi berbarengan. Dengan cara :
+
+`var a, b, c, d int = 1, 2, 4, 7`
+
+Kalau tipe data tidak disebutkan, kita mendeklarasikan variabel dengan tipe yang berbeda.
+
+```go
+var a, b = 6, "Hello"
+c, d := 7, "Samlekom"
+```

@@ -4,8 +4,6 @@
 
 ###   **Syntax**
 
-- **Syntax Dasar**
-
 Syntax atau sintaks di go itu dasarnya ada 4 :
 
 - Package declaration (deklarasi paket)

@@ -25,7 +25,8 @@ import "fmt"
 
 func main() {
   fmt.Println("Hello World!")
-}```
+}
+```
 
 
 **Line 1:*** Dalam Go-lang, setiap program itu dianggep sebagai bagian dari paket. Simpelnya paket itu kayak folder atau wadah buat ngelompokin file-file kode yang saling berhubungan biar rapi dan gampang dipakai ulang. Untuk `package main`, ini adalah package khusus buat ngejalanin programnya. Jadi pas dijalanin, Go melihat `package main` dan ada fungsi `main ()` di dalamnya, dia jadi tahu kalo ini adalah awal dari progamnya.

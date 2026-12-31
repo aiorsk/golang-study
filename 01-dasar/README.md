@@ -45,7 +45,7 @@ Di dalam Go, statements atau perintah dipisahkan dengan tanda `;`. Namun saat ka
 Salah satu detail penting yang harus diketahui juga adalah tanda kurung `{` tidak boleh berada di awal line, karena fungsi akan eror jika ditulis seperti itu. 
 
 
-**Compact Code**
+### **Compact Code**
 
 Karena Go ga peduli sama space/enter, kamu jadi bisa nulis kode dalam satu baris. Contohnya seperti :
 
@@ -56,7 +56,7 @@ Walaupun bisa, cuma tidak disarankan karena dengan menulis kode seperti ini suli
 ---
 
 
-##    ***Comments***
+###   **Comments**
 
 Comment adalah kata2 atau kode yang tidak akan dieksekusi. Gunanya cuman sebagai penjelas atau penanda, atau bahkan anda juga bisa menggunakannya untuk menyimpan kode untuk digunakan nanti.
 
@@ -108,7 +108,7 @@ func main() {
 }
 ```
 
-## **Deklarasi Berbarengan**
+### **Deklarasi Berbarengan**
 
 Jadi di Go, variabel bisa di deklarasi berbarengan. Dengan cara :
 

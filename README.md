@@ -1,4 +1,4 @@
-# golang-study
+# Golang Study
 
 Repo dokumentasi dan latihan pribadi selama belajar bahasa Go.
 

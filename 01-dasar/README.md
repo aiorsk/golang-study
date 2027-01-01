@@ -150,3 +150,24 @@ const (
 )
 ```
 
+## Output
+
+Dalam Go, ada beberapa fungsi output. Apa itu fungsi output? 
+
+Fungsi output(atau Output Functions) itu gampangnya fungsi-fungsi bawaan di bahasa pemrograman buat nampilin teks atau nilai ke layar (biasanya ke terminal atau console).
+
+Di Go, fungsi-fungsi ini ada di dalam package `fmt`. Makanya tadi di awal kita memasukan package `fmt` dengan cara `import "fmt"`.
+
+Kenapa perlu fungsi khusus? Karena kode yang jalan di belakang layar nggak bakal kelihatan hasilnya sama kamu kalau nggak disuruh "cetak" ke layar.
+
+Di Go, ada 3 fungsi output utama dan masing-masing mempunyai keunggulan dan kekurangannya sendiri sesuai dengan kebutuhan.
+
+Diantaranya ada :
+
+- `Print()` 
+    - Mencetak string, atau nilai dari sebuah variabel. Perbedaannya dari yang lain adalah `Print()` hanya mencetak nilai atau string dari variabel tersebut plek-ketiplek. Maksudnya ya singkatnya `Print()` bakal ngeprint sesuai yang dia terima, kalo anda tulisnya `Print("Hello", "World")`, outputnya yang keluar cuman `HelloWorld` tanpa spasi. Kalo mau ada spasinya, kamu harus nambahin `" "` secara manual. Lalu kalo mau pindah baris/enter, kamu harus nambahin `\n` secara manual.
+- `Println()`
+    - Sama seperti `Print()`, fungsi `Println()` juga mencetak string atau nilai dari sebuah variabel. Perbedaannya adalah `Println()` lebih praktis, fungsi ini langsung mencetak nilainya dengan spasi otomatis dan memindahkan baris/enter setelah outputnya. Simpelnya kalo anda nulisnya `Println("Hello", "World")` outputnya yang keluar adalah `Hello World` dengan pindah baris/enter setelahnya.
+- `Printf()`
+    - Sama persis seperti `Print()`, dia hanya mencetak variabel tanpa spasi dan enter otomatis. Perbedaan utamanya adalah kamu bisa menambahkan formatting dan ikut memprintnya. Contoh format yang ada adalah `%v` yang gunanya untuk menampilkan value dari sebuah variabel langsung tanpa keluar dari string. Jadi kalo kamu punya variabel `A = 10` dan kamu menjalankan perintah `Printf("Nilai dari variabel ini adalah %v\n")`, output yang keluar adalah `Nilai dari variabel ini adalah 10` dengan enter setelahnya. Lihat bagaimana `%v` berubah jadi `10`? Itu namanya formatting, dan ada banyak format yang bisa kamu gunakan. Untuk selengkapnya cek *https://www.w3schools.com/go/go_formatting_verbs.php*.
+

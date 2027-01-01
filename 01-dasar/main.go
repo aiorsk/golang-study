@@ -38,4 +38,10 @@ func main() {
 	// Konstanta
 	const g string = "Ini adalah konstanta" // Konstanta tidak dapat diubah nilainya setelah dideklarasikan.
 	fmt.Println(g)                          // Output: Ini adalah konstanta
+
+	// Fungsi Output
+	fmt.Print(g, "|ini bukan konstanta")                               // Output: Ini adalah konstanta, dan wajib diikuti dengan newline (\n) jika ingin pindah ke baris berikutnya.
+	fmt.Println("Ini", "adalah", "contoh", "fungsi", "Println")        // Output: Ini adalah contoh fungsi Println, otomatis menambahkan spasi dan pindah ke baris berikutnya.
+	fmt.Printf("Ini adalah contoh fungsi Printf dengan format: %v", b) // Output: Ini adalah contoh fungsi Printf dengan format %v.
+
 }

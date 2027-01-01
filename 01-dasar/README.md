@@ -174,6 +174,10 @@ Diantaranya ada :
 
 Mungkin kalo kamu coba ngetik `Print()` doang atau kalo kamu liat contohnya, kamu nyadar kalo kita wajib nulis `fmt` diawalnya. Simpelnya itu bekerja buat ngasih tau kalo fungsi `Print()` itu ada di package mana, inget kan kalo di awal kita udah `import "fmt"`? Iya itu simpelnya fmt di awal fungsi gunanya buat ngasih tau kalo *Eh itu fungsinya ada di package `fmt`.* 
 
- Nah sebenarnya bisa sih bisa diganti agar kita gak harus nulis `fmt` setiap awal fungsi. Misalnya kamu mau ubah kata `fmt`-nya jadi `f`, ya di awal kamu ubah `import "fmt"` jadi `import f "fmt"`. Jadi program tau kalo `f` itu maksudnya package `fmt`, karena begitu kamu bisa aja langsung nulis `f.Print()` dan programnya harusnya gak error. 
+ Nah sebenarnya bisa sih diganti agar kita gak harus nulis `fmt` setiap awal fungsi. Misalnya kamu mau ubah kata `fmt`-nya jadi `f`, ya di awal kamu ubah 
+ 
+ `import "fmt"` jadi `import f "fmt"` 
+ 
+ Jadi program tau kalo `f` itu maksudnya package `fmt`, karena begitu kamu bisa aja langsung nulis `f.Print()` dan programnya harusnya gak error. 
 
 Atau kalo kamu males untuk nulis apa-apa, kamu bisa aja nulis `import . "fmt"`. Jadi nanti kalo kamu nulis `Print()`, program udah tau kalo itu diambilnya dari package `fmt`.

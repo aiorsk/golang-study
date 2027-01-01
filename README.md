@@ -6,7 +6,7 @@ Repo dokumentasi dan latihan pribadi selama belajar bahasa Go.
 
 | Folder | Topik | Status |
 | :--- | :--- | :--- |
-| [01-dasar](./01-dasar) | Syntax, comments, variabel, percabangan, loop | Sedang dipelajari |
+| [01-dasar](./01-dasar) | Syntax dasar, konstanta, percabangan, loop | Sedang dipelajari |
 | [02-struct](./02-struct) | Struct dan method | Belum |
 
 ## Cara Menjalankan

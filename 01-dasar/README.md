@@ -150,7 +150,7 @@ const (
 )
 ```
 
-## Output
+## **3. Output**
 
 Dalam Go, ada beberapa fungsi output. Apa itu fungsi output? 
 
@@ -171,3 +171,9 @@ Diantaranya ada :
 - `Printf()`
     - Sama persis seperti `Print()`, dia hanya mencetak variabel tanpa spasi dan enter otomatis. Perbedaan utamanya adalah kamu bisa menambahkan formatting dan ikut memprintnya. Contoh format yang ada adalah `%v` yang gunanya untuk menampilkan value dari sebuah variabel langsung tanpa keluar dari string. Jadi kalo kamu punya variabel `A = 10` dan kamu menjalankan perintah `Printf("Nilai dari variabel ini adalah %v\n")`, output yang keluar adalah `Nilai dari variabel ini adalah 10` dengan enter setelahnya. Lihat bagaimana `%v` berubah jadi `10`? Itu namanya formatting, dan ada banyak format yang bisa kamu gunakan. Untuk selengkapnya cek *https://www.w3schools.com/go/go_formatting_verbs.php*.
 
+
+Mungkin kalo kamu coba ngetik `Print()` doang atau kalo kamu liat contohnya, kamu nyadar kalo kita wajib nulis `fmt` diawalnya. Simpelnya itu bekerja buat ngasih tau kalo fungsi `Print()` itu ada di package mana, inget kan kalo di awal kita udah `import "fmt"`? Iya itu simpelnya fmt di awal fungsi gunanya buat ngasih tau kalo *Eh itu fungsinya ada di package `fmt`.* 
+
+ Nah sebenarnya bisa sih bisa diganti agar kita gak harus nulis `fmt` setiap awal fungsi. Misalnya kamu mau ubah kata `fmt`-nya jadi `f`, ya di awal kamu ubah `import "fmt"` jadi `import f "fmt"`. Jadi program tau kalo `f` itu maksudnya package `fmt`, karena begitu kamu bisa aja langsung nulis `f.Print()` dan programnya harusnya gak error. 
+
+Atau kalo kamu males untuk nulis apa-apa, kamu bisa aja nulis `import . "fmt"`. Jadi nanti kalo kamu nulis `Print()`, program udah tau kalo itu diambilnya dari package `fmt`.

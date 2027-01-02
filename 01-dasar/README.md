@@ -75,7 +75,7 @@ Dalam Go, ada banyak jenis variabel yang bisa digunakan. Beberapa contohnya adal
 
 `int` - menyimpan nilai angka bulat, seperti 123 atau -123
 
-`float32` - menyimpan nilai angka desimal, seperti 6,7 atau -6,7
+`float32` - menyimpan nilai angka desimal, seperti 6.7 atau -6.7
 
 `string` - menyimpan teks, seperti "Samlekom".
 
@@ -89,7 +89,7 @@ Perbedaan `var` dan `:=`
 
 | Tipe | Perbedaan | Contoh Penggunaan |
 | --- | --- | --- |
-| `var` | `var` harus menulis tipe datanya, tetapi bisa digunakan di luar fungsi  | `var variableName type = value` |
+| `var` | `var` bisa digunakan di luar fungsi  | `var variableName type = value` |
 | `:=` | `:=` tidak harus menulis tipe datanya, tetapi harus digunakan di dalam fungsi | `variableName := value` |
 
 Jika kita menggunakan `var`, kita wajib menulis tipe datanya. Namun `var` dapat kita gunakan di luar fungsi. Bahkan untuk memudahkan, kita dapat membuat deklarasinya menjadi bentuk blok seperti ini :
@@ -108,7 +108,7 @@ Jika kita menggunakan `:=` tanpa tipe datanya, nanti Go sendiri akan menentukan 
 func main() {
     a := 0
     b := 1
-    c := Hello
+    c := "Hello"
 }
 ```
 ---
@@ -165,11 +165,11 @@ Di Go, ada 3 fungsi output utama dan masing-masing mempunyai keunggulan dan keku
 Diantaranya ada :
 
 - `Print()` 
-    - Mencetak string, atau nilai dari sebuah variabel. Perbedaannya dari yang lain adalah `Print()` hanya mencetak nilai atau string dari variabel tersebut plek-ketiplek. Maksudnya ya singkatnya `Print()` bakal ngeprint sesuai yang dia terima, kalo anda tulisnya `Print("Hello", "World")`, outputnya yang keluar cuman `HelloWorld` tanpa spasi. Kalo mau ada spasinya, kamu harus nambahin `" "` secara manual. Lalu kalo mau pindah baris/enter, kamu harus nambahin `\n` secara manual.
+    - Mencetak string, atau nilai dari sebuah variabel. Perbedaannya dari yang lain adalah `Print()` hanya mencetak dari variabel tersebut plek-ketiplek. Maksudnya ya singkatnya `Print()` bakal ngeprint sesuai yang dia terima, kalo anda tulisnya `Print(a, b)` dimana variabel `a` itu nilainya 6 dan variabel `b` itu string berisi `Hello`, outputnya yang keluar cuman `6Hello` tanpa spasi. Kalo mau ada spasinya, kamu harus nambahin `" "` secara manual. Lalu kalo mau pindah baris/enter, kamu harus nambahin `\n` secara manual.
 - `Println()`
     - Sama seperti `Print()`, fungsi `Println()` juga mencetak string atau nilai dari sebuah variabel. Perbedaannya adalah `Println()` lebih praktis, fungsi ini langsung mencetak nilainya dengan spasi otomatis dan memindahkan baris/enter setelah outputnya. Simpelnya kalo anda nulisnya `Println("Hello", "World")` outputnya yang keluar adalah `Hello World` dengan pindah baris/enter setelahnya.
 - `Printf()`
-    - Sama persis seperti `Print()`, dia hanya mencetak variabel tanpa spasi dan enter otomatis. Perbedaan utamanya adalah kamu bisa menambahkan formatting dan ikut memprintnya. Contoh format yang ada adalah `%v` yang gunanya untuk menampilkan value dari sebuah variabel langsung tanpa keluar dari string. Jadi kalo kamu punya variabel `A = 10` dan kamu menjalankan perintah `Printf("Nilai dari variabel ini adalah %v\n")`, output yang keluar adalah `Nilai dari variabel ini adalah 10` dengan enter setelahnya. Lihat bagaimana `%v` berubah jadi `10`? Itu namanya formatting, dan ada banyak format yang bisa kamu gunakan. Untuk selengkapnya cek *https://www.w3schools.com/go/go_formatting_verbs.php*.
+    - Sama persis seperti `Print()`, dia hanya mencetak variabel tanpa spasi dan enter otomatis. Perbedaan utamanya adalah kamu bisa menambahkan formatting dan ikut memprintnya. Contoh format yang ada adalah `%v` yang gunanya untuk menampilkan value dari sebuah variabel langsung tanpa keluar dari string. Jadi kalo kamu punya variabel `A = 10` dan kamu menjalankan perintah `Printf("Nilai dari variabel ini adalah %v\n", A)`, output yang keluar adalah `Nilai dari variabel ini adalah 10` dengan enter setelahnya. Lihat bagaimana `%v` berubah jadi `10`? Itu namanya formatting, dan ada banyak format yang bisa kamu gunakan. Untuk selengkapnya cek *https://www.w3schools.com/go/go_formatting_verbs.php*.
 
 
 Mungkin kalo kamu coba ngetik `Print()` doang atau kalo kamu liat contohnya, kamu nyadar kalo kita wajib nulis `fmt` diawalnya. Simpelnya itu bekerja buat ngasih tau kalo fungsi `Print()` itu ada di package mana, inget kan kalo di awal kita udah `import "fmt"`? Iya itu simpelnya fmt di awal fungsi gunanya buat ngasih tau kalo *Eh itu fungsinya ada di package `fmt`.* 
@@ -181,3 +181,4 @@ Mungkin kalo kamu coba ngetik `Print()` doang atau kalo kamu liat contohnya, kam
  Jadi program tau kalo `f` itu maksudnya package `fmt`, karena begitu kamu bisa aja langsung nulis `f.Print()` dan programnya harusnya gak error. 
 
 Atau kalo kamu males untuk nulis apa-apa, kamu bisa aja nulis `import . "fmt"`. Jadi nanti kalo kamu nulis `Print()`, program udah tau kalo itu diambilnya dari package `fmt`.
+

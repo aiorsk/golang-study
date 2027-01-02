@@ -1,8 +1,6 @@
 # **Catatan Go-lang dasar**
 
-## **1. Syntax, Comments, Variabel**
-
-###   **Syntax**
+## **1. Syntax**
 
 Syntax atau sintaks di go itu dasarnya ada 4 :
 
@@ -59,7 +57,7 @@ Walaupun bisa, cuma tidak disarankan karena dengan menulis kode seperti ini suli
 ---
 
 
-###   **Comments**
+##   **2. Comments**
 
 Comment adalah kata2 atau kode yang tidak akan dieksekusi. Gunanya cuman sebagai penjelas atau penanda, atau bahkan anda juga bisa menggunakannya untuk menyimpan kode untuk digunakan nanti.
 
@@ -69,7 +67,7 @@ Comment di go dapat ditulis dengan `//`. Jika commentnya mau banya barisnya, gun
 ---
 
 
-## **Variabel**
+## **3. Variabel**
 
 Dalam Go, ada banyak jenis variabel yang bisa digunakan. Beberapa contohnya adalah :
 
@@ -92,7 +90,7 @@ Perbedaan `var` dan `:=`
 | `var` | `var` bisa digunakan di luar fungsi  | `var variableName type = value` |
 | `:=` | `:=` tidak harus menulis tipe datanya, tetapi harus digunakan di dalam fungsi | `variableName := value` |
 
-Jika kita menggunakan `var`, kita wajib menulis tipe datanya. Namun `var` dapat kita gunakan di luar fungsi. Bahkan untuk memudahkan, kita dapat membuat deklarasinya menjadi bentuk blok seperti ini :
+Jika kita menggunakan var, kita bisa menulis tipe datanya (dan wajib ditulis kalau belum dikasih nilai awal). Namun `var` dapat kita gunakan di luar fungsi. Bahkan untuk memudahkan, kita dapat membuat deklarasinya menjadi bentuk blok seperti ini :
 
 ```go
 var (
@@ -130,7 +128,7 @@ c, d := 7, "Samlekom"
 ---
 
 
-## **2. Konstanta**
+## **4. Konstanta**
 
 Jika kamu punya variabel yang tidak boleh berubah nilainya, kamu bisa menggunakan keyword `const`. Simpelnya ini membuat sebuah variabel menjadi READ-ONLY dan tidak dapat diubah-ubah, literally arti dari kata konstanta. 
 
@@ -150,7 +148,7 @@ const (
 )
 ```
 
-## **3. Output**
+## **5. Output**
 
 Dalam Go, ada beberapa fungsi output. Apa itu fungsi output? 
 
@@ -182,3 +180,21 @@ Mungkin kalo kamu coba ngetik `Print()` doang atau kalo kamu liat contohnya, kam
 
 Atau kalo kamu males untuk nulis apa-apa, kamu bisa aja nulis `import . "fmt"`. Jadi nanti kalo kamu nulis `Print()`, program udah tau kalo itu diambilnya dari package `fmt`.
 
+---
+
+
+## **6. Tipe Data**
+
+Mengetahui tipe data itu penting dalam dunia pemrograman. Makanya penting buat tau apa  saja tipe-tipe data yang ada.
+
+Di dalam Go, data variabel itu bersifat statis. Jadi kalau sebuah variabel sudah ditentukan tipe variabelnya, variabel itu hanya bisa menyimpan data dengan tipe tersebut.
+
+Go pada dasarnya memiliki 3 tipe data :
+
+- ***bool***
+    - Tipe data ***bool*** atau ***boolean*** adalah sebuah tipe data yang hanya bisa menyimpan data dalam bentuk biner yaitu `True` atau `False`.
+- ***Numeric***
+    - Tipe data ***Numeric*** adalah sebuah tipe data yang menyimpan data dalam bentuk angka. Contohnya ada `interger`, `float32`, dan `complex`.
+- ***string***
+    - Tipe data ***string*** adalah sebuah tipe data yang menyimpan data dalam bentuk sebuah huruf/kata. 
+    
